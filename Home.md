@@ -13,7 +13,8 @@ A repository containing files reproducing dVRK labels for Set Up Joints(SUJ). Th
 
 - Put double-side tape on the back of entire printed paper. 
 
-[[media/two-side_tape.jpg]]
+
+![](https://github.com/CUHK-BRME/dvrk_suj_rulers/wiki/media/two-side_tape.jpg )
 
 - Cut each of rulers with scissors.
 
